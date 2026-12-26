@@ -1,0 +1,22 @@
+; SPI mode 0, transmit only, MSB first. PIO is used because GPIO8 is not a hardware SPI TX pin.
+.program spi_tx
+.side_set 1
+    out pins, 1  side 0
+    nop          side 1
+
+% c-sdk {
+static inline void spi_tx_init(PIO pio, uint sm, uint offset, uint din, uint clk, float div) {
+    pio_sm_config c = spi_tx_program_get_default_config(offset);
+    sm_config_set_out_pins(&c, din, 1);
+    sm_config_set_sideset_pins(&c, clk);
+    sm_config_set_out_shift(&c, false, true, 8);
+    sm_config_set_fifo_join(&c, PIO_FIFO_JOIN_TX);
+    sm_config_set_clkdiv(&c, div);
+    pio_gpio_init(pio, din);
+    pio_gpio_init(pio, clk);
+    pio_sm_set_consecutive_pindirs(pio, sm, din, 1, true);
+    pio_sm_set_consecutive_pindirs(pio, sm, clk, 1, true);
+    pio_sm_init(pio, sm, offset, &c);
+    pio_sm_set_enabled(pio, sm, true);
+}
+%}

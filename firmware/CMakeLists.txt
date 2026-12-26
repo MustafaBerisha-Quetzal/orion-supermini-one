@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 3.13)
+set(PICO_BOARD pico2)
+include(pico_sdk_import.cmake)
+project(orion_su5 C CXX ASM)
+pico_sdk_init()
+
+set(LCD ST7789 CACHE STRING "ST7789 or ST7735")
+option(RAM_ONLY "Run from RAM (needed: board has no flash chip)" ON)
+
+add_executable(orion_su5 main.c lcd.c)
+pico_generate_pio_header(orion_su5 ${CMAKE_CURRENT_LIST_DIR}/spi_tx.pio)
+target_compile_definitions(orion_su5 PRIVATE LCD_${LCD}=1)
+target_link_libraries(orion_su5 pico_stdlib hardware_pio hardware_pwm hardware_clocks)
+if(RAM_ONLY)
+    pico_set_binary_type(orion_su5 no_flash)
+endif()
+pico_add_extra_outputs(orion_su5)
