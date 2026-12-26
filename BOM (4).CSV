@@ -1,0 +1,14 @@
+Board,Quantity,Designator,Comment,Footprint,Manufacturer Part,Manufacturer,LCSC Part,LCSC Link,Note
+Board1,2,"C1,C2",15pF,C0201,GRM0335C1H150JA01D,Murata,C85891,https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_MuRata_GRM0335C1H150JA01D_15pF-150-5-50V_C85891.html,Replaces C525069; 50V C0G
+Board1,13,"C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C16",100nF,C0201,GRM033R61A104KE15D,Murata,C76934,https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Murata-Electronics-GRM033R61A104KE15D_C76934.html,Replaces C115575; 10V X5R
+Board1,1,C15,10uF 16V,C1206,CL31B106KOHNNNE,Samsung,C47971,https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_SAMSUNG_CL31B106KOHNNNE_10uF-106-10-16V_C47971.html,Replaces C2178879; 16V X7R
+Board1,2,"R3,R4",5.1k,R0402,0402WGF5101TCE,UNI-ROYAL,C25905,https://www.lcsc.com/product-detail/C25905.html,Replaces C6192552; 1%
+Board1,1,U1,RP2350A,QFN-60_L7.0-W7.0-P0.40-TL-EP3.4,RP2350A,Raspberry Pi,C42411118,https://www.lcsc.com/product-detail/C42411118.html,Replaces C9900136995
+Board1,1,U2,2x2 female header 2.54mm,HDR-TH_4P-P2.54-V-F-R2-C2-S2.54,2.54-2*2,ZHOURI,C2977590,https://lcsc.com/product-detail/Female-Headers_ZHOURI-2-54-2-2_C2977590.html,Substitute for F535-02DG0CF4201 (C9900174314); check height
+Board1,1,U3,USB-C 6 pin,USB-C-SMD_TYPE-C2.06PIN-L7.4,TYPE-C 6PIN,SHOU HAN,C7507406,https://www.lcsc.com/product-detail/C7507406.html,Substitute for C9900021822; CHECK FOOTPRINT against datasheet before ordering
+Board1,1,U5,Tactile switch,SW-SMD_4P-L6.2-W6.2-P4.00-LS6.8,SKRAAME010,ALPSALPINE,C139788,https://www.lcsc.com/product-detail/Tactile-Switches_ALPSALPINE_C139788.html,Replaces C9900007833
+Board1,1,U6,12MHz crystal 10pF,CRYSTAL-SMD_4P-L3.2-W2.5-BL,ABM8-272-T3,Abracon,C20625731,https://www.lcsc.com/product-detail/C20625731.html,CHANGED from 32MHz (C9900010434) to 12MHz for RP2350; update schematic
+Board1,1,U7,3.3V LDO,SOT-223_L6.5-W3.5-P2.30-LS7.0-BR,LMS8117AMP-3.3/NOPB,TI,C201952,https://www.lcsc.com/product-detail/C201952.html,
+Board2,1,LCD1,1.8inch LCD module,LCD-TH_L56.5-W34.0_1-8INCH-LCD-MODULE,1.8inch LCD Module,Waveshare,C359940,https://www.lcsc.com/product-detail/C359940.html,Stock is low or varies
+Board1,8,"TP1,TP2,TP3,TP4,TP5,TP6,TP7,TP8",Test point,Test-Point-0.5mm,,,,,"PCB pad, nothing to buy"
+Board2,8,"TP1,TP2,TP3,TP4,TP5,TP6,TP7,TP8",Test point,Test-Point-0.5mm,,,,,"PCB pad, nothing to buy"
